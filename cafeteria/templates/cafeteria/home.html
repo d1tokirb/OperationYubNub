@@ -1,0 +1,22 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Endor Ewok Academy</title>
+</head>
+
+<body>
+    <h1>Endor Ewok Academy</h1>
+    <p>Welcome to the Endor Ewok Academy!</p>
+    <img src="{% static 'cafeteria/images/academy.png' %}" alt="Academy" width="900" height="500">
+    <br>
+    <br>
+    <a href="{% url 'login' %}">
+        <button>Cafeteria Login</button>
+    </a>
+</body>
+
+</html>

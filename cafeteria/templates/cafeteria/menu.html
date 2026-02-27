@@ -1,0 +1,29 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ewok Menu</title>
+</head>
+
+<body>
+    <h1>Ewok Menu</h1>
+    <ul>
+        <li>Berry Stew</li>
+        <li>Roast Beast</li>
+        <li>Alien Fruit</li>
+        <li>Mud Pie</li>
+    </ul>
+
+    <p>Welcome to the Ewok Menu!</p>
+    <img src="{% static 'cafeteria/images/lunch.png' %}" alt="Lunch" width="900" height="500">
+    <br>
+    <br>
+    <a href="{% url 'home' %}">
+        <button>Back to Home</button>
+    </a>
+</body>
+
+</html>
